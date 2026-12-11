@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Nervous System Is Looking For A Friend. Apparently, It's You. — Dear Little Human</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky">
+
+  <header class="site-head">
+    <span class="mark">est. 2026</span>
+    <h1>Dear Little Human</h1>
+    <p>Extra by nature. Unbothered by choice.</p>
+    <nav class="site-nav">
+      <a href="index.html">Entries</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+
+  <main class="page">
+    <div class="stamp">
+      <div class="stamp-inner"><b>Dec 11</b>2026</div>
+    </div>
+    <a class="back-link" href="index.html">← All entries</a>
+    <div class="entry-meta">Entry No. 39 · <a href="index.html?genre=Letters" style="color:inherit;">Letters</a></div>
+    <div class="entry">
+      <h1 class="post-title">Your Nervous System Is Looking For A Friend. Apparently, It's You.</h1>
+      <p class="dek">Now accepting applications for one very special position: my best friend.</p>
+
+      <p class="salute">Hiiii, bestie!</p>
+      <p>Okay, so we need to talk.</p>
+      <p>And before you say, "Not now, I have things to do," I would like to remind you that I have been living inside you for YEARS. The least you can do is give me five minutes. I am not asking for a kidney.</p>
+      <p>So, I have been thinking...</p>
+      <p>We have known each other for quite some time now. We live in the same body, share the same address, attend all the same events, and yet I feel like we barely communicate.</p>
+      <p>Which is honestly embarrassing.</p>
+      <p>I mean, I have been sending you signals for YEARS.</p>
+      <p>I send you anxiety. You say, "I am probably just tired."</p>
+      <p>I send you exhaustion. You say, "Let me just finish these five things."</p>
+      <p>I send you a stomach ache. You blame the food.</p>
+      <p>I send you a very clear warning about someone who makes you uncomfortable, and you say, "Maybe I am overthinking."</p>
+      <p>GIRL. I AM THE ONE WHO IS SUPPOSED TO BE OVERTHINKING. THAT IS MY JOB.</p>
+      <p>And frankly, I think we need to work on our friendship.</p>
+      <p>I am currently accepting applications for one very special position.</p>
+      <p>My best friend.</p>
+      <p>Requirements?</p>
+      <p>Someone who listens when I say I am overwhelmed.</p>
+      <p>Someone who does not call me dramatic every time I raise an alarm.</p>
+      <p>Someone who understands that healing is a two-person project.</p>
+      <p>And, preferably, someone who stops ignoring me until I have to communicate through exhaustion, anxiety and a sudden urge to cancel every plan and become a mysterious woman living in the mountains.</p>
+      <p>Yes, darling. I am talking about YOU.</p>
+      <p>Now, before you accept this friendship, there is something you should know about me.</p>
+      <p>We are learning to say no. Choosing ourselves. Refusing to entertain situations that make us uncomfortable.</p>
+      <p>Look at you! Character development!</p>
+      <p>But, bestie, I need you to understand something.</p>
+      <p>When you finally say no to someone, I might spend the next three business days wondering whether we have ruined the relationship.</p>
+      <p>You will be sitting there enjoying your afternoon, and I will be conducting an internal investigation.</p>
+      <p>And when you finally stop explaining yourself to everyone, I might need a minute to process the fact that we are apparently allowed to do that.</p>
+      <p>You see, unfamiliar doesn't always mean unsafe.</p>
+      <p>Sometimes, it just means we haven't done it before.</p>
+      <p>So please, be patient with me.</p>
+      <p>I am learning that disappointing someone does not automatically mean we are in danger.</p>
+      <p>I AM TIRED, BABE. BUT I AM TRYING.</p>
+      <p>I am slowly realizing:</p>
+      <p>You meet someone. Lesson.</p>
+      <p>Someone disappoints you. Lesson.</p>
+      <p>You make a mistake. Growth opportunity.</p>
+      <p>You have a bad day. Character development.</p>
+      <p>I am trying to protect you with everything I have learned.</p>
+      <p>And perhaps, for once, we can stop treating each other like two people who accidentally got stuck in the same apartment.</p>
+      <p>Because, well, we did.</p>
+      <p>And we are going to be here for a while.</p>
+      <p>So, how about we become friends?</p>
+      <p>Proper friends.</p>
+      <p>You and me.</p>
+      <p>A little less fighting, a little more listening, and hopefully fewer emergency meetings over things that happened three years ago.</p>
+      <p>With love, an unreasonable number of emotional notifications and a genuine desire to enjoy life with you,</p>
+      <p>Your Nervous System.</p>
+      <blockquote class="kill-shot">P.S. If you could stop saying "I am fine" when you are clearly not fine, that would be wonderful. I live here, remember?</blockquote>
+    </div>
+    <div class="engagement">
+  <button id="like-btn">🤍 Like <span id="like-count">0</span></button>
+</div>
+
+<div class="share-row">
+  <button id="native-share-btn" class="share-btn">Share</button>
+  <a id="wa-share-btn" class="share-btn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <button id="copy-link-btn" class="share-btn">Copy Link</button>
+</div>
+
+<script>
+(function () {
+  const pageUrl = window.location.href;
+  const pageTitle = document.title.replace(" — Dear Little Human", "");
+  const shareText = pageTitle + " — " + pageUrl;
+
+  const nativeShareBtn = document.getElementById('native-share-btn');
+  if (nativeShareBtn) {
+    if (navigator.share) {
+      nativeShareBtn.addEventListener('click', () => {
+        navigator.share({ title: pageTitle, url: pageUrl }).catch(() => {});
+      });
+    } else {
+      nativeShareBtn.style.display = 'none';
+    }
+  }
+
+  const waBtn = document.getElementById('wa-share-btn');
+  if (waBtn) {
+    waBtn.href = 'https://wa.me/?text=' + encodeURIComponent(shareText);
+  }
+
+  const copyBtn = document.getElementById('copy-link-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(pageUrl).then(() => {
+        const original = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = original; }, 1600);
+      }).catch(() => {});
+    });
+  }
+})();
+</script>
+
+<div id="disqus_thread"></div>
+<script>
+    var disqus_config = function () {
+        this.page.url = window.location.href;
+        this.page.identifier = "post-39";
+    };
+    (function() {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://hearttalks.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+</script>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+  import { getDatabase, ref, onValue, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDMJyvYiewuypCRIYhRinYCkte3AKz6ALU",
+    authDomain: "hearttalks-a2824.firebaseapp.com",
+    databaseURL: "https://hearttalks-a2824-default-rtdb.firebaseio.com",
+    projectId: "hearttalks-a2824",
+    storageBucket: "hearttalks-a2824.firebasestorage.app",
+    messagingSenderId: "701318493139",
+    appId: "1:701318493139:web:2db42d8e245317a8b1b526"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+  const postId = "post-39";
+  const likeRef = ref(db, "likes/" + postId);
+
+  onValue(likeRef, (snap) => {
+    document.getElementById("like-count").textContent = snap.val() || 0;
+  });
+
+  document.getElementById("like-btn").addEventListener("click", () => {
+    if (localStorage.getItem("liked_" + postId)) return;
+    runTransaction(likeRef, (current) => (current || 0) + 1);
+    localStorage.setItem("liked_" + postId, "true");
+  });
+</script>
+  </main>
+
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring.</footer>
+</div>
+</body>
+</html>
