@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap');
 
 :root {
   --paper: #FBF8F3;
@@ -439,3 +440,13 @@ body::after {
 .letter-art svg { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 8px 24px rgba(23,21,15,0.12); }
 .card-art { display: block; background-image: none !important; margin-bottom: 16px; }
 .card-art svg { display: block; width: 100%; height: auto; border-radius: 14px; }
+
+/* ---- Letter pages: chunky hand-lettered type (Gochi Hand), big title, smaller body ---- */
+body:has(h1.post-title) .entry h1.post-title { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-weight: 400; font-size: clamp(2.9rem, 9vw, 4.6rem); line-height: 1.02; letter-spacing: 0; margin: 0 0 18px; }
+body:has(h1.post-title) .entry .dek { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.3rem; line-height: 1.4; }
+body:has(h1.post-title) .entry p,
+body:has(h1.post-title) .entry ul.tactics li,
+body:has(h1.post-title) .entry ol.tactics li { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-size: 1.28rem; line-height: 1.55; letter-spacing: 0.005em; }
+body:has(h1.post-title) .entry blockquote.kill-shot { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.9rem; line-height: 1.25; letter-spacing: 0; }
+body:has(h1.post-title) .entry h3.sub { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.7rem; }
+.letter-art text { font-family: 'Gochi Hand', 'Gaegu', cursive !important; font-weight: 400; }
