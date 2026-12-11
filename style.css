@@ -450,3 +450,13 @@ body:has(h1.post-title) .entry ol.tactics li { font-family: 'Gochi Hand', 'Comic
 body:has(h1.post-title) .entry blockquote.kill-shot { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.9rem; line-height: 1.25; letter-spacing: 0; }
 body:has(h1.post-title) .entry h3.sub { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.7rem; }
 .letter-art text { font-family: 'Gochi Hand', 'Gaegu', cursive !important; font-weight: 400; }
+
+/* ---- Site-wide hand lettering ---- */
+:root { --display: 'Gochi Hand', 'Comic Sans MS', cursive; --body: 'Gochi Hand', 'Comic Sans MS', cursive; --mono: 'Gochi Hand', 'Comic Sans MS', cursive; }
+html { font-size: 112.5%; }
+body { font-size: 1rem; line-height: 1.6; }
+.sky *, .sky { font-style: normal !important; }
+.site-head h1 { font-weight: 400; letter-spacing: 0; }
+body:has(h1.post-title) .entry p, body:has(h1.post-title) .entry ul.tactics li, body:has(h1.post-title) .entry ol.tactics li { font-size: 1.1rem; }
+body:has(h1.post-title) .entry .dek { font-size: 1.15rem; }
+body:has(h1.post-title) .entry blockquote.kill-shot { font-size: 1.6rem; }
