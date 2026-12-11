@@ -25,7 +25,8 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  background: var(--paper);
+  background: #99D9E3 url('clouds.svg') top center / 100% auto repeat-y;
+  min-height: 100vh;
   color: var(--text);
   font-family: var(--body);
   line-height: 1.75;
@@ -45,7 +46,7 @@ a {
 a:hover, a:focus-visible { background-size: 100% 1px; color: var(--accent); }
 a:focus-visible, button:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
 
-.sky { max-width: 700px; margin: 0 auto; padding: 0 24px 140px; }
+.sky { max-width: 700px; margin: 28px auto 120px; padding: 0 24px 72px; background: var(--paper); border-radius: 22px; box-shadow: 0 12px 40px rgba(23,21,15,0.14); position: relative; z-index: 1; }
 body.home .sky { max-width: 1160px; }
 
 /* ---- Masthead ---- */
@@ -417,3 +418,17 @@ hr.rule { border: none; border-top: 1px solid var(--line); margin: 56px 0; }
 
 /* letters: no drop cap on the salutation line */
 .entry .dek + p.salute::first-letter { all: unset; }
+
+/* ---- Sky and grass backdrop: clouds drift with the page, grass stays put ---- */
+body::after {
+  content: '';
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  height: clamp(64px, 11vh, 110px);
+  background: #3FA856;
+  z-index: 0;
+  pointer-events: none;
+}
+@media (max-width: 760px) {
+  .sky { margin: 12px 10px 96px; padding-left: 18px; padding-right: 18px; border-radius: 16px; }
+}
