@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Your Heart Wants to Tell You About Forgiving and Forgetting People Who Hurt You — Dear Little Human</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky">
+
+  <header class="site-head">
+    <span class="mark">est. 2026</span>
+    <h1>Dear Little Human</h1>
+    <p>Extra by nature. Unbothered by choice.</p>
+    <nav class="site-nav">
+      <a href="index.html">Entries</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+
+  <main class="page">
+    <div class="stamp">
+      <div class="stamp-inner"><b>Dec 11</b>2026</div>
+    </div>
+    <a class="back-link" href="index.html">← All entries</a>
+    <div class="entry-meta">Entry No. 41 · <a href="index.html?genre=Letters" style="color:inherit;">Letters</a></div>
+    <div class="entry">
+      <h1 class="post-title">What Your Heart Wants to Tell You About Forgiving and Forgetting People Who Hurt You</h1>
+      <p class="dek">Some people can remain forgiven and permanently unavailable.</p>
+
+      <p class="salute">Hiiii, sweetheart!</p>
+      <p>So, apparently, we are forgiving people now?</p>
+      <p>Interesting.</p>
+      <p>VERY interesting.</p>
+      <p>May I ask who approved this decision?</p>
+      <p>Because I would like to have a word with management.</p>
+      <p>I mean, someone hurts you, makes you question your worth, ruins perfectly good afternoons, and then suddenly we are supposed to be the bigger person?</p>
+      <p>BABE. I AM ALREADY A HEART. HOW MUCH BIGGER DO YOU WANT ME TO BE?</p>
+      <p>And don't even get me started on this whole "forgive and forget" business.</p>
+      <p>FORGET?</p>
+      <p>I remember the exact tone of someone's voice when they said something hurtful. I remember the conversations you replayed at 2 a.m. I remember the times you cried in the bathroom and came out pretending you had something in your eye.</p>
+      <p>And now you want me to forget?</p>
+      <p>With what? A software update?</p>
+      <p>Listen, I am your heart. Your personal emotional storage department. And unfortunately, I have a few complaints.</p>
+      <p>CAN WE PLEASE STOP MAKING EXCUSES FOR PEOPLE WHO KNEW EXACTLY WHAT THEY WERE DOING?</p>
+      <p>Oh, they didn't mean it?</p>
+      <p>Oh, they were having a difficult time?</p>
+      <p>Oh, maybe they didn't know how much it would hurt us?</p>
+      <p>Sweetheart, I am sure they had a difficult time. I hope they find a nice hobby.</p>
+      <p>CHAPTER CLOSED!!!</p>
+      <p>YOU MISS THEM? EXCUSE ME, HAVE YOU FORGOTTEN THE ENTIRE HISTORY?</p>
+      <p>I BEG YOUR FINEST PARDON.</p>
+      <p>Listen to me very carefully.</p>
+      <p>I DARE YOU.</p>
+      <p>I DOUBLE DARE YOU.</p>
+      <p>Go back to that person, and I will personally make sure every butterfly in your stomach files a resignation letter.</p>
+      <p>YOU DO NOT HAVE TO BE THE BIGGER PERSON EVERY SINGLE TIME.</p>
+      <p>I am sorry, but who started this competition?</p>
+      <p>Because I would like to withdraw our entry.</p>
+      <p>You have spent so much time trying to be understanding, forgiving, patient, mature and emotionally available that I am beginning to wonder when we get to be the person who is simply NOT INTERESTED.</p>
+      <p>Not interested in explaining.</p>
+      <p>Not interested in fixing.</p>
+      <p>Not interested in hearing another 45-minute explanation about why someone treated us badly.</p>
+      <p>You can let go of resentment without reopening the door.</p>
+      <p>And you certainly do not have to send a "Heyyy, how have you been?" text just because you have decided not to hate someone anymore.</p>
+      <p>WHAT IS THIS? A CUSTOMER RETENTION PROGRAM?</p>
+      <p>Some people can remain forgiven and permanently unavailable.</p>
+      <p>I think that is a beautiful arrangement.</p>
+      <p>And please, stop confusing forgiveness with reconciliation.</p>
+      <p>And if you ever forget, don't worry.</p>
+      <p>I will be right here.</p>
+      <p>Ready with the screenshots.</p>
+      <p>Ready with the reminders.</p>
+      <p>And ready to ask you WHAT ON EARTH YOU ARE THINKING if you even consider going back.</p>
+      <p>Because I love you, darling.</p>
+      <p>But I am NOT supporting that particular life choice.</p>
+      <p>With love, a suspiciously detailed memory and absolutely no interest in attending their apology tour,</p>
+      <p>Your Heart.</p>
+      <blockquote class="kill-shot">P.S. I am not saying we should hold grudges. I am simply saying that if someone has already shown us the trailer, we do not need to buy tickets for the full movie.</blockquote>
+    </div>
+    <div class="engagement">
+  <button id="like-btn">🤍 Like <span id="like-count">0</span></button>
+</div>
+
+<div class="share-row">
+  <button id="native-share-btn" class="share-btn">Share</button>
+  <a id="wa-share-btn" class="share-btn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  <button id="copy-link-btn" class="share-btn">Copy Link</button>
+</div>
+
+<script>
+(function () {
+  const pageUrl = window.location.href;
+  const pageTitle = document.title.replace(" — Dear Little Human", "");
+  const shareText = pageTitle + " — " + pageUrl;
+
+  const nativeShareBtn = document.getElementById('native-share-btn');
+  if (nativeShareBtn) {
+    if (navigator.share) {
+      nativeShareBtn.addEventListener('click', () => {
+        navigator.share({ title: pageTitle, url: pageUrl }).catch(() => {});
+      });
+    } else {
+      nativeShareBtn.style.display = 'none';
+    }
+  }
+
+  const waBtn = document.getElementById('wa-share-btn');
+  if (waBtn) {
+    waBtn.href = 'https://wa.me/?text=' + encodeURIComponent(shareText);
+  }
+
+  const copyBtn = document.getElementById('copy-link-btn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText(pageUrl).then(() => {
+        const original = copyBtn.textContent;
+        copyBtn.textContent = 'Copied!';
+        setTimeout(() => { copyBtn.textContent = original; }, 1600);
+      }).catch(() => {});
+    });
+  }
+})();
+</script>
+
+<div id="disqus_thread"></div>
+<script>
+    var disqus_config = function () {
+        this.page.url = window.location.href;
+        this.page.identifier = "post-41";
+    };
+    (function() {
+        var d = document, s = d.createElement('script');
+        s.src = 'https://hearttalks.disqus.com/embed.js';
+        s.setAttribute('data-timestamp', +new Date());
+        (d.head || d.body).appendChild(s);
+    })();
+</script>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
+  import { getDatabase, ref, onValue, runTransaction } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDMJyvYiewuypCRIYhRinYCkte3AKz6ALU",
+    authDomain: "hearttalks-a2824.firebaseapp.com",
+    databaseURL: "https://hearttalks-a2824-default-rtdb.firebaseio.com",
+    projectId: "hearttalks-a2824",
+    storageBucket: "hearttalks-a2824.firebasestorage.app",
+    messagingSenderId: "701318493139",
+    appId: "1:701318493139:web:2db42d8e245317a8b1b526"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const db = getDatabase(app);
+  const postId = "post-41";
+  const likeRef = ref(db, "likes/" + postId);
+
+  onValue(likeRef, (snap) => {
+    document.getElementById("like-count").textContent = snap.val() || 0;
+  });
+
+  document.getElementById("like-btn").addEventListener("click", () => {
+    if (localStorage.getItem("liked_" + postId)) return;
+    runTransaction(likeRef, (current) => (current || 0) + 1);
+    localStorage.setItem("liked_" + postId, "true");
+  });
+</script>
+  </main>
+
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring.</footer>
+</div>
+</body>
+</html>
