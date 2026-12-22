@@ -26,11 +26,13 @@ main.page { animation: none; }
 .field svg { width: auto; flex: 0 1 auto; min-width: 0; transform-origin: bottom; }
 .about main .ab-reply p { font-size: 1.22rem; max-width: 42em; }
 .ab-reply h2 { font-weight: 400; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.05; margin: 0 0 8px; color: var(--ink); }
-.ab-reply { margin: 54px 0 0; }
-.ab-go { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.ab-reply { margin: 0; text-align: center; }
+.ab-go { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
 .ab-go a { background: none; border: 3px solid var(--ink); border-radius: 100px; padding: 8px 22px; font-size: 1.15rem; color: var(--ink); }
 .ab-go a:first-child { background: #FFD23F; }
-@media (max-width: 760px) { .ab-sun { padding: 34px 20px 0; } .field svg:nth-child(n+5) { display: none; } .field svg { max-height: 165px; } .ab-hero { grid-template-columns: 1fr; } }
+.ab-sea { background: #CDEBF7; }
+.shore { display: block; width: calc(100% + 96px); height: 260px; margin: 30px -48px 0; }
+@media (max-width: 760px) { .shore { width: calc(100% + 40px); height: 210px; margin: 24px -20px 0; } .ab-sun { padding: 34px 20px 0; } .field svg:nth-child(n+5) { display: none; } .field svg { max-height: 165px; } .ab-hero { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body class="about">
@@ -71,7 +73,7 @@ main.page { animation: none; }
       <div class="field"><svg style="height:190px;transform:rotate(-3deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:240px;transform:rotate(2deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:170px;transform:rotate(-2deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:265px;transform:rotate(1deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:205px;transform:rotate(3deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:235px;transform:rotate(-2deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg><svg style="height:180px;transform:rotate(2deg)" viewBox="0 0 164 400" aria-hidden="true"><use href="#sfs"/></svg></div>
     </section>
 
-    <section class="ab-reply">
+    <section class="ab-sun ab-sea">
       <h2>A word from the sea</h2>
       <p>She comes to me and looks at me for hours. Then she sits near me and writes.</p>
       <p>I think she is in love with me. Her eyes sparkle when she looks at me.</p>
@@ -81,6 +83,10 @@ main.page { animation: none; }
       <p>I have heard her stories before you, and with her, I am also sending love. We are together in this.</p>
       <p>You are also welcome to visit me someday.</p>
       <p class="sign">With love,<br>The sea</p>
+      <svg class="shore" viewBox="0 0 900 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#17150F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M250 26q11-13 20 0q9-13 20 0"/><path d="M306 44q8-10 15 0q7-10 15 0"/><path d="M640 22q10-12 18 0q8-12 18 0"/></g><path d="M-150 72q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0q37.5 -16 75 0t75 0V260H-150Z" fill="#5FB4D6" stroke="#17150F" stroke-width="3" stroke-linejoin="round"/><path d="M-240 102q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0q45 -18 90 0t90 0V260H-240Z" fill="#7CC8E2" stroke="#17150F" stroke-width="3" stroke-linejoin="round"/><path d="M-230 134q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0q52.5 -18 105 0t105 0V260H-230Z" fill="#A6DDEE" stroke="#17150F" stroke-width="3" stroke-linejoin="round"/><path d="M-10 172Q60 150 130 170T280 168T430 172T580 166T730 172T910 164V270H-10Z" fill="#FFFFFF" stroke="#17150F" stroke-width="3"/><path d="M-10 192Q60 172 130 190T280 188T430 192T580 186T730 192T910 184V270H-10Z" fill="#F6DDA4" stroke="#17150F" stroke-width="3"/><g fill="#C99B4B"><circle cx="70" cy="226" r="2.5"/><circle cx="190" cy="214" r="2.5"/><circle cx="250" cy="240" r="2.5"/><circle cx="400" cy="246" r="2.5"/><circle cx="520" cy="212" r="2.5"/><circle cx="610" cy="244" r="2.5"/><circle cx="700" cy="214" r="2.5"/><circle cx="845" cy="238" r="2.5"/></g><g stroke="#17150F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M0.0 -24.0L6.2 -8.5L22.8 -7.4L10.0 3.2L14.1 19.4L0.0 10.5L-14.1 19.4L-10.0 3.2L-22.8 -7.4L-6.2 -8.5Z" fill="#F2875B" transform="translate(316 220) rotate(14)"/><g transform="translate(588 222) rotate(-10)"><path d="M-8 18L-26 -2Q-26 -24 0 -26Q26 -24 26 -2L8 18Z" fill="#FBC4C0"/><path d="M-3 17L-13 -20M0 17V-25M3 17L13 -20" fill="none" stroke-width="2.4"/></g><g transform="translate(452 218) rotate(-4)"><path d="M0 -14Q-22 -24 -46 -16V18Q-22 10 0 20Q22 10 46 18V-16Q22 -24 0 -14Z" fill="#FFFDF6"/><path d="M0 -14V20" fill="none"/><path d="M-36 -8Q-22 -12 -10 -7M-36 2Q-22 -2 -10 3M10 -7Q22 -12 34 -9" fill="none" stroke-width="2.2"/><path d="M20 6L56 -22L62 -15L27 12L18 14Z" fill="#FFD23F"/></g><path d="M0.0 -24.0L6.2 -8.5L22.8 -7.4L10.0 3.2L14.1 19.4L0.0 10.5L-14.1 19.4L-10.0 3.2L-22.8 -7.4L-6.2 -8.5Z" fill="#FFD23F" transform="translate(792 222) rotate(-18) scale(.8)"/><g transform="translate(128 224) rotate(12) scale(.85)"><path d="M-8 18L-26 -2Q-26 -24 0 -26Q26 -24 26 -2L8 18Z" fill="#FFFDF6"/><path d="M-3 17L-13 -20M0 17V-25M3 17L13 -20" fill="none" stroke-width="2.4"/></g></g></svg>
+    </section>
+
+    <section class="ab-reply">
       <div class="ab-go"><a href="index.html">Read my letters</a><a href="kids.html">Letters for kids</a></div>
     </section>
   </main>
