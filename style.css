@@ -73,7 +73,7 @@ body.home .sky { max-width: 1160px; }
   font-optical-sizing: auto;
   font-weight: 400;
   font-size: clamp(3rem, 9vw, 5.4rem);
-  margin: 0 0 10px;
+  margin: 0 0 30px;
   color: var(--ink);
   letter-spacing: -0.02em;
   line-height: 0.98;
