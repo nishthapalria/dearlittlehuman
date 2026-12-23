@@ -48,6 +48,8 @@ main.page { animation: none; }
 .sch main .s-msg { margin: 18px 0 0; } .sch main .s-msg:empty { display: none; } .s-msg.bad { color: #A3200F; }
 @media (max-width: 760px) { .s-box, .s-form { padding: 32px 20px; } .s-learn, .s-grid { grid-template-columns: 1fr; } .s-part { grid-template-columns: 1fr; gap: 6px; } .s-part svg { width: 130px; } .s-facts { grid-template-columns: 1fr; gap: 0; } .s-facts dd { margin-bottom: 12px; } .sch .site-nav { column-gap: 20px; } }
 .s-price { display: flex; flex-wrap: wrap; gap: 12px clamp(18px, 5vw, 44px); margin: 6px 0 16px; } .sch main .s-price p { margin: 0; } .s-price b { display: block; font-weight: 400; font-size: clamp(2.1rem, 6vw, 2.7rem); line-height: 1.1; color: var(--ink); }
+.s-form label[hidden], .s-more[hidden] { display: none; }
+.s-link { background: none; border: 0; padding: 4px 0; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; } .s-link:focus-visible { outline: 4px solid #5FB4D6; outline-offset: 2px; }
 .s-book { scroll-margin-top: 20px; } .s-book > h2 { text-align: center; }
 .s-pick { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 0 0 26px; } .s-pick[hidden] { display: none; }
 .s-pick button { background: #fff; border: 3px solid var(--ink); border-radius: 100px; padding: 9px 28px; min-height: 52px; font-family: inherit; font-size: 1.3rem; line-height: 1.3; color: var(--ink); cursor: pointer; }
@@ -144,10 +146,11 @@ main.page { animation: none; }
         <dt>Where</dt><dd>Online, on a video call</dd>
         <dt>How often</dt><dd>Twice a month, ongoing</dd>
         <dt>How long</dt><dd>One hour</dd>
-        <dt>Who can join</dt><dd>1 to 3 children, aged 7 to 11</dd>
+        <dt>Who can join</dt><dd>Children aged 7 to 11, alone or together</dd>
       </dl>
-      <div class="s-price"><p><b>$30</b>1 child</p><p><b>$50</b>2 children</p><p><b>$70</b>3 children</p></div>
+      <div class="s-price"><p><b>$30</b>1 child</p><p><b>$40</b>2 children</p><p><b>$50</b>3 children</p></div>
       <p>These are introductory prices, for the whole group, for each one-hour session.</p>
+      <p class="s-more">More than 3 children? <button type="button" class="s-link">Click here and write how many</button>, and Nishtha will write back with a price.</p>
       <p>Siblings or friends can join together. One parent books for the group.</p>
       <p>A parent sits in for the whole session.</p>
       <p style="margin:0">This is a creative writing and feelings session. It is not therapy, counseling or a diagnosis.</p>
@@ -158,7 +161,8 @@ main.page { animation: none; }
       <div class="s-grid">
         <label>Your name<input name="Parent name" required autocomplete="name"></label>
         <label>Your email<input name="email" type="email" required autocomplete="email"></label>
-        <label>How many children?<select name="Number of children" required><option value="">Choose one</option><option>1 child, $30 a session</option><option>2 children, $50 a session</option><option>3 children, $70 a session</option></select></label>
+        <label>How many children?<select name="Number of children" required><option value="">Choose one</option><option>1 child, $30 a session</option><option>2 children, $40 a session</option><option>3 children, $50 a session</option><option value="More than 3">More than 3 children</option></select></label>
+        <label class="s-count" hidden>Write the number of children<input name="Exact number of children" type="number" min="4" inputmode="numeric" disabled></label>
         <label>Their ages<input name="Ages" required placeholder="For example, 8 and 10"></label>
         <label>Time zone<select name="Time zone" required><option value="">Choose one</option><option>Pacific</option><option>Mountain</option><option>Central</option><option>Eastern</option><option>Another time zone</option></select></label>
         <label>Days and times that suit you<input name="Days and times" required placeholder="For example, Saturdays"></label>
@@ -227,7 +231,7 @@ main.page { animation: none; }
     var el = f.querySelector(':invalid');
     if (el) {
       var n = el.type === 'checkbox' ? (f.dataset.kind === 'school' ? 'the box about a staff member' : 'the box about sitting in the session') : '“' + el.closest('label').firstChild.textContent.trim() + '”';
-      say(el.name === 'Number of students' && el.value ? 'Please write the number of students, for example 20.' : el.name === 'email' && el.value ? 'Please check the email address.' : 'Please fill in ' + n + '.', true);
+      say(el.name === 'Exact number of children' && el.value ? 'Please write 4 or more. For 1 to 3 children, choose from the list above.' : el.name === 'Number of students' && el.value ? 'Please write the number of students, for example 20.' : el.name === 'email' && el.value ? 'Please check the email address.' : 'Please fill in ' + n + '.', true);
       el.focus(); return;
     }
     if (!SEND_TO) { say('This is a preview, so nothing was sent. The form is filled in correctly.'); return; }
@@ -239,6 +243,15 @@ main.page { animation: none; }
       .then(function () { btn.disabled = false; });
   });
 });
+  var many = document.querySelector('[name="Number of children"]'), more = document.querySelector('.s-more');
+  if (!many) { more.hidden = true; }
+  else {
+    var box = document.querySelector('.s-count'), num = box.querySelector('input');
+    function count() { var on = many.value === 'More than 3'; box.hidden = !on; num.disabled = !on; num.required = on; }
+    many.addEventListener('change', count);
+    many.form.addEventListener('reset', function () { setTimeout(count); });
+    more.querySelector('button').addEventListener('click', function () { many.value = 'More than 3'; count(); num.focus(); });
+  }
   var pick = document.querySelector('.s-pick'), btns = pick.querySelectorAll('button');
   function show(id) {
     btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.for === id); document.getElementById(b.dataset.for).hidden = b.dataset.for !== id; });
