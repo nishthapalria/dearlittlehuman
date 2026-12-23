@@ -169,7 +169,7 @@ main.page { animation: none; }
         <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
       </div>
       <label class="tick"><input type="checkbox" name="Parent will sit in the session" value="Yes" required><span>I am a parent or guardian, and I will sit in for the whole session.</span></label>
-      <input type="hidden" name="_subject" value="Book a session: parent">
+      <input type="hidden" name="_subject" value="Book a session: parent"><input type="hidden" name="_template" value="table">
       <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
       <button class="s-btn" type="submit">Send</button>
       <p class="s-msg" role="status" aria-live="polite"></p>
@@ -207,7 +207,7 @@ main.page { animation: none; }
         <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
       </div>
       <label class="tick"><input type="checkbox" name="Staff member will be present" value="Yes" required><span>A member of our staff will stay with the children during the session.</span></label>
-      <input type="hidden" name="_subject" value="Book a session: school">
+      <input type="hidden" name="_subject" value="Book a session: school"><input type="hidden" name="_template" value="table">
       <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
       <button class="s-btn" type="submit">Send</button>
       <p class="s-msg" role="status" aria-live="polite"></p>
@@ -221,10 +221,9 @@ main.page { animation: none; }
 </div>
 <script>
 (function () {
-  var SEND_TO = ''; // form address goes here before publishing
+  var SEND_TO = 'https://formsubmit.co/ajax/5e699762143fce5215466a6f55eff8ca';
   document.querySelectorAll('.s-form').forEach(function (f) {
   var msg = f.querySelector('.s-msg'), btn = f.querySelector('button');
-  if (!SEND_TO) { f.innerHTML = '<h2>The form opens very soon</h2><p style="margin:0">We are getting it ready. Please come back in a few days to book your session.</p>'; return; }
   function say(t, bad) { msg.textContent = t; msg.classList.toggle('bad', !!bad); }
   f.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -235,7 +234,7 @@ main.page { animation: none; }
       el.focus(); return;
     }
     if (!SEND_TO) { say('This is a preview, so nothing was sent. The form is filled in correctly.'); return; }
-    btn.disabled = true; say('Sending...');
+    btn.disabled = true; say('Sending... This can take up to a minute. Please keep this page open.');
     fetch(SEND_TO, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw 0; }); })
       .then(function () { f.reset(); say('Thank you. Your message is on its way, and Nishtha will write back soon.'); })
