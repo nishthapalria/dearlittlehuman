@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a session, Dear Little Human</title>
+<meta name="description" content="Book a live online session about feelings for children aged 7 to 11, with Nishtha Palria. For parents and schools, twice a month.">
+<link rel="stylesheet" href="style.css">
+<style>
+.sch .sky { max-width: 980px; }
+.sch .site-head { margin-bottom: 24px; }
+.sch .site-nav { flex-wrap: wrap; row-gap: 6px; column-gap: 26px; }
+.sch main p, .sch main li { font-size: 1.22rem; line-height: 1.5; margin: 0 0 14px; }
+.sch h2 { font-weight: 400; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.05; margin: 0 0 18px; color: var(--ink); }
+.sch h3 { font-weight: 400; font-size: 1.8rem; line-height: 1.1; margin: 0 0 8px; color: var(--ink); }
+main.page { animation: none; }
+.s-hero { text-align: center; margin: 0 auto 46px; max-width: 44rem; }
+.s-hero h1 { font-weight: 400; font-size: clamp(2.7rem, 7.6vw, 4.4rem); line-height: 1; margin: 0 0 18px; color: var(--ink); }
+.s-hero .faces { display: flex; justify-content: center; gap: 4px; margin: 0 0 14px; }
+.s-hero .faces svg { width: 24%; max-width: 132px; height: auto; }
+.s-btn { display: inline-block; background: #FFD23F; border: 3px solid var(--ink); border-radius: 100px; padding: 9px 26px; font-family: inherit; font-size: 1.25rem; line-height: 1.4; color: var(--ink); cursor: pointer; }
+.s-btn:hover { background: #F7C21E; color: var(--ink); }
+.s-btn:disabled { opacity: .6; cursor: default; }
+.s-box { border-radius: 26px; padding: 46px 48px; margin: 0 0 30px; }
+.s-yellow { background: #FFE48F; } .s-blue { background: #CDEBF7; }
+.s-learn { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 40px; }
+.sch main .s-learn li { margin: 0; padding-top: 12px; border-top: 3px solid var(--ink); }
+.s-hour { padding: 16px 0 0; margin: 0 0 40px; }
+.s-part { display: grid; grid-template-columns: 170px 1fr; gap: 34px; align-items: center; padding: 22px 0; }
+.s-part + .s-part { border-top: 2px solid var(--line); }
+.s-part svg { width: 100%; height: auto; }
+.sch main .s-part p { margin: 0 0 8px; }
+.sch main .s-part .say { color: var(--accent); }
+.s-facts { display: grid; grid-template-columns: auto 1fr; gap: 8px 30px; margin: 0 0 20px; font-size: 1.3rem; line-height: 1.4; }
+.s-facts dt { color: #45606B; } .s-facts dd { margin: 0; color: var(--ink); }
+.s-form { border: 3px solid var(--ink); border-radius: 26px; padding: 42px 48px 46px; margin: 0; scroll-margin-top: 20px; }
+.s-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 26px; margin: 24px 0 22px; }
+.s-grid .wide { grid-column: 1 / -1; }
+.s-form label { display: block; font-size: 1.12rem; line-height: 1.3; color: var(--ink); }
+.s-form label small { font-size: 1rem; color: #6A6256; }
+.s-form input, .s-form select, .s-form textarea { display: block; width: 100%; min-height: 50px; margin-top: 6px; padding: 9px 14px; font-family: inherit; font-size: 1.12rem; color: var(--ink); background: #fff; border: 2px solid var(--ink); border-radius: 14px; }
+.s-form textarea { min-height: 120px; resize: vertical; }
+.s-form :is(input, select, textarea, button):focus-visible { outline: 4px solid #5FB4D6; outline-offset: 2px; }
+.s-form label.tick { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 22px; }
+.s-form .tick input { width: 24px; min-height: 24px; height: 24px; flex: none; margin: 0; accent-color: var(--ink); }
+.s-form .trap { position: absolute; left: -9999px; }
+.sch main .s-note { font-size: 1.05rem; color: #6A6256; margin: 16px 0 0; }
+.sch main .s-msg { margin: 18px 0 0; } .sch main .s-msg:empty { display: none; } .s-msg.bad { color: #A3200F; }
+@media (max-width: 760px) { .s-box, .s-form { padding: 32px 20px; } .s-learn, .s-grid { grid-template-columns: 1fr; } .s-part { grid-template-columns: 1fr; gap: 6px; } .s-part svg { width: 130px; } .s-facts { grid-template-columns: 1fr; gap: 0; } .s-facts dd { margin-bottom: 12px; } .sch .site-nav { column-gap: 20px; } }
+.s-price { display: flex; flex-wrap: wrap; gap: 12px clamp(18px, 5vw, 44px); margin: 6px 0 16px; } .sch main .s-price p { margin: 0; } .s-price b { display: block; font-weight: 400; font-size: clamp(2.1rem, 6vw, 2.7rem); line-height: 1.1; color: var(--ink); }
+.s-book { scroll-margin-top: 20px; } .s-book > h2 { text-align: center; }
+.s-pick { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; margin: 0 0 26px; } .s-pick[hidden] { display: none; }
+.s-pick button { background: #fff; border: 3px solid var(--ink); border-radius: 100px; padding: 9px 28px; min-height: 52px; font-family: inherit; font-size: 1.3rem; line-height: 1.3; color: var(--ink); cursor: pointer; }
+.s-pick button[aria-pressed=true] { background: #FFD23F; }
+.s-pick button:focus-visible { outline: 4px solid #5FB4D6; outline-offset: 2px; }
+.s-pane { margin-bottom: 40px; } .s-pane[hidden] { display: none; }
+</style>
+</head>
+<body class="sch">
+<div class="sky">
+
+  <header class="site-head">
+    <span class="mark">est. 2026</span>
+    <h1>Dear Little Human</h1>
+    <nav class="site-nav">
+      <a href="index.html">Letters</a>
+      <a href="kids.html">For Kids</a>
+      <a href="book.html" class="current">Book a Session</a>
+      <a href="why.html">Why</a>
+      <a href="about.html">About</a>
+      <a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="s-hero">
+      <div class="faces"><svg viewBox="0 0 200 168" aria-hidden="true"><ellipse cx="100" cy="158" rx="62" ry="6" fill="#E3E1D8"/><path d="M62 140c-8 2-10 12-2 15 8 2 14-3 14-8M138 140c8 2 10 12 2 15-8 2-14-3-14-8" fill="#F5B79C" stroke="#1A1A1A" stroke-width="3.5"/><circle cx="100" cy="80" r="66" fill="#F5B79C" stroke="#1A1A1A" stroke-width="4"/><path d="M72 72c4-6 10-6 14 0M114 72c4-6 10-6 14 0" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"/><ellipse cx="68" cy="88" rx="9" ry="6" fill="#EE8FB0"/><ellipse cx="132" cy="88" rx="9" ry="6" fill="#EE8FB0"/><path d="M86 86h28c0 10-6 18-14 18s-14-8-14-18z" fill="#E23D22" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/></svg><svg viewBox="0 0 200 168" aria-hidden="true"><path d="M44 92c-14-6-14-30 2-36-2-18 18-28 32-20 8-14 34-14 42 0 14-8 34 2 32 20 16 6 16 30 2 36 4 18-16 30-30 22-10 12-34 12-44 0-16 8-38-4-36-22z" fill="#F7A8C8" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<path d="M70 50c6 4 6 12 0 16M128 48c-6 6-4 14 2 18M100 40v18" stroke="#D9759E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<circle cx="80" cy="88" r="15" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="3.5"/><circle cx="120" cy="88" r="15" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="3.5"/><path d="M95 88h10" stroke="#1A1A1A" stroke-width="3.5"/>
+<circle cx="82" cy="89" r="4.5" fill="#1A1A1A"/><circle cx="122" cy="89" r="4.5" fill="#1A1A1A"/>
+<path d="M90 114c6 5 14 5 20 0" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8"/></svg><svg viewBox="0 0 200 168" aria-hidden="true"><ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8" opacity="0.8"/><g stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round"><path d="M22 70h12l6-12 8 24 6-12h8M178 70h-12l-6-12-8 24-6-12h-8"/></g>
+<path d="M100 150C46 114 34 86 44 62c10-24 42-26 56-6 14-20 46-18 56 6 10 24-2 52-56 88z" fill="#E23D22" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<path d="M62 62c4-8 12-12 20-12" stroke="#FF9F8F" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M78 84c4-6 10-6 14 0M108 84c4-6 10-6 14 0" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<path d="M90 102c6 6 14 6 20 0" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<ellipse cx="74" cy="98" rx="7" ry="4.5" fill="#FF9FB5"/><ellipse cx="126" cy="98" rx="7" ry="4.5" fill="#FF9FB5"/>
+<g transform="rotate(-30 130 120)"><rect x="114" y="112" width="32" height="14" rx="6" fill="#F5C29C" stroke="#1A1A1A" stroke-width="2.5"/><circle cx="126" cy="119" r="1.3" fill="#1A1A1A"/><circle cx="134" cy="119" r="1.3" fill="#1A1A1A"/></g></svg><svg viewBox="0 0 200 168" aria-hidden="true"><path d="M112 10L62 86h34l-18 64 62-84h-36l22-56z" fill="#F7C21E" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="92" cy="74" r="3.5" fill="#1A1A1A"/><circle cx="108" cy="74" r="3.5" fill="#1A1A1A"/>
+<path d="M92 86c4 4 12 4 16 0" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" fill="none"/>
+<g stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"><path d="M28 60h22M20 80h26M30 100h18M152 52l14-8M156 74h20"/></g>
+<ellipse cx="100" cy="160" rx="50" ry="5" fill="#E3E1D8"/></svg></div>
+      <h1>Come and spend an hour with us.</h1>
+      <p>Dear Little Human is now a live online session. For one hour, children aged 7 to 11 talk, play and write about what they feel, together with Nishtha.</p>
+      <a class="s-btn" href="#book">Book a session</a>
+    </section>
+
+    <section class="s-box s-yellow">
+      <h2>What children can learn</h2>
+      <ul class="s-learn">
+        <li>How to put a name to what they are feeling.</li>
+        <li>That it is possible to feel two things at once.</li>
+        <li>How a feeling shows up in the brain, the heart and the tummy.</li>
+        <li>That there is more than one good way to respond when a day goes wrong.</li>
+        <li>How to listen when a friend is having a hard time.</li>
+        <li>Who they can talk to when they need help.</li>
+      </ul>
+    </section>
+
+    <section class="s-hour">
+      <h2>What happens in the hour</h2>
+      <div class="s-part"><svg viewBox="0 0 200 168" aria-hidden="true"><ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8" opacity="0.8"/><path d="M84 148h32M100 150v-12" stroke="#1A1A1A" stroke-width="5" stroke-linecap="round"/><ellipse cx="100" cy="80" rx="54" ry="64" fill="#C08A3E" stroke="#1A1A1A" stroke-width="4"/><ellipse cx="100" cy="80" rx="44" ry="54" fill="#E0F2FE" stroke="#1A1A1A" stroke-width="3"/><path d="M70 50l14-14M72 66l24-24" stroke="#FFFCF3" stroke-width="5" stroke-linecap="round"/><circle cx="86" cy="84" r="4.5" fill="#1A1A1A"/><circle cx="114" cy="84" r="4.5" fill="#1A1A1A"/><path d="M84 100h32c0 12-8 18-16 18s-16-6-16-18z" fill="#E23D22" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/><path d="M162 30l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#F7C21E" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <div><h3>The Emotion Detective</h3>
+        <p>Children become detectives of their own emotions. We give them everyday situations, and they look for the feelings hiding inside.</p>
+        <p class="say">What does frustration look like? How does excitement feel? Can we feel two emotions at once?</p></div></div>
+      <div class="s-part"><svg viewBox="0 0 200 168" aria-hidden="true"><path d="M44 92c-14-6-14-30 2-36-2-18 18-28 32-20 8-14 34-14 42 0 14-8 34 2 32 20 16 6 16 30 2 36 4 18-16 30-30 22-10 12-34 12-44 0-16 8-38-4-36-22z" fill="#F7A8C8" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<path d="M70 50c6 4 6 12 0 16M128 48c-6 6-4 14 2 18M100 40v18" stroke="#D9759E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<circle cx="80" cy="88" r="15" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="3.5"/><circle cx="120" cy="88" r="15" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="3.5"/><path d="M95 88h10" stroke="#1A1A1A" stroke-width="3.5"/>
+<circle cx="82" cy="89" r="4.5" fill="#1A1A1A"/><circle cx="122" cy="89" r="4.5" fill="#1A1A1A"/>
+<path d="M90 114c6 5 14 5 20 0" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+<ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8"/></svg>
+        <div><h3>Meet Your Inner Team</h3>
+        <p>Children meet the brain, the heart and the nerves, and find out what each one is trying to tell them.</p>
+        <p class="say">Someone did not invite me to play. What does my heart say? What does my brain say?</p></div></div>
+      <div class="s-part"><svg viewBox="0 0 200 168" aria-hidden="true"><ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8" opacity="0.8"/><polygon points="100.0,16.0 118.8,62.1 168.5,65.8 130.4,97.9 142.3,146.2 100.0,120.0 57.7,146.2 69.6,97.9 31.5,65.8 81.2,62.1" fill="#FF9F1C" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="88" cy="84" r="5" fill="#1A1A1A"/><circle cx="112" cy="84" r="5" fill="#1A1A1A"/><circle cx="89.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="113.5" cy="82.5" r="1.6" fill="#fff"/>
+<path d="M86 98h28c0 12-7 18-14 18s-14-6-14-18z" fill="#E23D22" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M30 28l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        <div><h3>My Little Emotional Toolkit</h3>
+        <p>Every child makes a card of their own to take home.</p>
+        <p class="say">When I feel overwhelmed, I can... When I feel angry, I can... When I need help, I can talk to... One thing I want to remind myself is...</p></div></div>
+    </section>
+
+    <section class="s-book" id="book">
+      <h2>Book a session</h2>
+      <div class="s-pick" role="group" aria-label="Who is booking?" hidden>
+        <button type="button" data-for="parent" aria-pressed="true">I am a parent</button>
+        <button type="button" data-for="school" aria-pressed="false">I am from a school</button>
+      </div>
+      <div class="s-pane" id="parent">
+      <div class="s-box s-blue">
+      <h2>The details</h2>
+      <dl class="s-facts">
+        <dt>Where</dt><dd>Online, on a video call</dd>
+        <dt>How often</dt><dd>Twice a month, ongoing</dd>
+        <dt>How long</dt><dd>One hour</dd>
+        <dt>Who can join</dt><dd>1 to 3 children, aged 7 to 11</dd>
+      </dl>
+      <div class="s-price"><p><b>$30</b>1 child</p><p><b>$50</b>2 children</p><p><b>$70</b>3 children</p></div>
+      <p>These are introductory prices, for the whole group, for each one-hour session.</p>
+      <p>Siblings or friends can join together. One parent books for the group.</p>
+      <p>A parent sits in for the whole session.</p>
+      <p style="margin:0">This is a creative writing and feelings session. It is not therapy, counseling or a diagnosis.</p>
+    </div>
+      <form class="s-form" data-kind="parent" novalidate>
+      <h2>Your details</h2>
+      <p style="margin:0">This form is for parents. Tell us a little about your group, and Nishtha will write back to you.</p>
+      <div class="s-grid">
+        <label>Your name<input name="Parent name" required autocomplete="name"></label>
+        <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+        <label>How many children?<select name="Number of children" required><option value="">Choose one</option><option>1 child, $30 a session</option><option>2 children, $50 a session</option><option>3 children, $70 a session</option></select></label>
+        <label>Their ages<input name="Ages" required placeholder="For example, 8 and 10"></label>
+        <label>Time zone<select name="Time zone" required><option value="">Choose one</option><option>Pacific</option><option>Mountain</option><option>Central</option><option>Eastern</option><option>Another time zone</option></select></label>
+        <label>Days and times that suit you<input name="Days and times" required placeholder="For example, Saturdays"></label>
+        <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
+      </div>
+      <label class="tick"><input type="checkbox" name="Parent will sit in the session" value="Yes" required><span>I am a parent or guardian, and I will sit in for the whole session.</span></label>
+      <input type="hidden" name="_subject" value="Book a session: parent">
+      <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+      <button class="s-btn" type="submit">Send</button>
+      <p class="s-msg" role="status" aria-live="polite"></p>
+      <p class="s-note">Nothing is final and nothing is charged until Nishtha writes back and you both agree on a time. Your details are used only to reply to you.</p>
+    </form>
+      </div>
+      <div class="s-pane" id="school">
+      <div class="s-box s-blue">
+      <h2>The details</h2>
+      <dl class="s-facts">
+        <dt>Where</dt><dd>Online, on a video call</dd>
+        <dt>How often</dt><dd>Twice a month, ongoing</dd>
+        <dt>How long</dt><dd>One hour</dd>
+        <dt>Group size</dt><dd>Up to 20 students, aged 7 to 11</dd>
+        <dt>Price</dt><dd>$130 for each one-hour session, introductory price</dd>
+      </dl>
+      <p>More than 20 students? We split them into groups of up to 20. Each group has its own session, at $130 an hour, and one form is enough for all of them.</p>
+      <p>A teacher or another member of the school staff stays with the children for the whole session.</p>
+      <p style="margin:0">This is a creative writing and feelings session. It is not therapy, counseling or a diagnosis.</p>
+    </div>
+      <form class="s-form" data-kind="school" novalidate>
+      <h2>Your details</h2>
+      <p style="margin:0">This form is for schools. Tell us a little about yours, and Nishtha will write back to you.</p>
+      <div class="s-grid">
+        <label class="wide">School name<input name="School" required autocomplete="organization"></label>
+        <label>Your name<input name="Name" required autocomplete="name"></label>
+        <label>Your role at the school<input name="Role" required placeholder="Teacher, counselor, principal"></label>
+        <label>School email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Phone <small>(optional)</small><input name="Phone" type="tel" autocomplete="tel"></label>
+        <label>City and state<input name="City and state" required></label>
+        <label>Time zone<select name="Time zone" required><option value="">Choose one</option><option>Pacific</option><option>Mountain</option><option>Central</option><option>Eastern</option><option>Another time zone</option></select></label>
+        <label>Age or grade of the students<input name="Age or grade" required></label>
+        <label>How many students in total?<input name="Number of students" type="number" min="1" required inputmode="numeric"></label>
+        <label class="wide">Days and times that suit you<input name="Days and times" required placeholder="For example, Tuesdays after 1 pm"></label>
+        <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
+      </div>
+      <label class="tick"><input type="checkbox" name="Staff member will be present" value="Yes" required><span>A member of our staff will stay with the children during the session.</span></label>
+      <input type="hidden" name="_subject" value="Book a session: school">
+      <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+      <button class="s-btn" type="submit">Send</button>
+      <p class="s-msg" role="status" aria-live="polite"></p>
+      <p class="s-note">Nothing is final and nothing is charged until Nishtha writes back and you both agree on a time. Your details are used only to reply to you.</p>
+    </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a></footer>
+</div>
+<script>
+(function () {
+  var SEND_TO = ''; // form address goes here before publishing
+  document.querySelectorAll('.s-form').forEach(function (f) {
+  var msg = f.querySelector('.s-msg'), btn = f.querySelector('button');
+  if (!SEND_TO) { f.innerHTML = '<h2>The form opens very soon</h2><p style="margin:0">We are getting it ready. Please come back in a few days to book your session.</p>'; return; }
+  function say(t, bad) { msg.textContent = t; msg.classList.toggle('bad', !!bad); }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var el = f.querySelector(':invalid');
+    if (el) {
+      var n = el.type === 'checkbox' ? (f.dataset.kind === 'school' ? 'the box about a staff member' : 'the box about sitting in the session') : '“' + el.closest('label').firstChild.textContent.trim() + '”';
+      say(el.name === 'Number of students' && el.value ? 'Please write the number of students, for example 20.' : el.name === 'email' && el.value ? 'Please check the email address.' : 'Please fill in ' + n + '.', true);
+      el.focus(); return;
+    }
+    if (!SEND_TO) { say('This is a preview, so nothing was sent. The form is filled in correctly.'); return; }
+    btn.disabled = true; say('Sending...');
+    fetch(SEND_TO, { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(f) })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw 0; }); })
+      .then(function () { f.reset(); say('Thank you. Your message is on its way, and Nishtha will write back soon.'); })
+      .catch(function () { say('Sorry, that did not send. Your answers are still here, so please try again in a moment.', true); })
+      .then(function () { btn.disabled = false; });
+  });
+});
+  var pick = document.querySelector('.s-pick'), btns = pick.querySelectorAll('button');
+  function show(id) {
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.for === id); document.getElementById(b.dataset.for).hidden = b.dataset.for !== id; });
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.for); }); });
+  pick.hidden = false;
+  show(location.hash === '#school' ? 'school' : 'parent');
+})();
+</script>
+</body>
+</html>

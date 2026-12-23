@@ -88,7 +88,8 @@ body.home .sky { max-width: 1160px; }
 }
 .site-nav {
   display: flex;
-  gap: 32px;
+  flex-wrap: wrap;
+  gap: 6px 32px;
   justify-content: center;
   font-family: var(--mono);
   font-weight: 600;
