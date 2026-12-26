@@ -485,3 +485,9 @@ body:has(h1.post-title) .entry blockquote.kill-shot { font-size: 1.6rem; }
 .dlh-form .dlh-btn { justify-self: start; }
 .site-nav { row-gap: 6px; }
 .card[hidden] { display: none; }
+.dlh-two { grid-template-columns: 1fr 1fr; gap: 10px; }
+.dlh-two .dlh-box { padding: 12px 14px; }
+.dlh-two .dlh-box p { display: none; }
+.dlh-two .dlh-box h3 { font-size: 1.15rem; }
+body.home .dlh { margin-top: 32px; }
+body.home .site-head { padding: 28px 0 12px; margin-bottom: 20px; }

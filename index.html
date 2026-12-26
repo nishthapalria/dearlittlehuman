@@ -43,7 +43,7 @@
 
     <section class="dlh" id="experiences">
       <h2>What you can do here</h2>
-      <div class="dlh-grid">
+      <div class="dlh-grid dlh-two">
         <div class="dlh-box"><h3>Read</h3><p>Letters for grown-ups and for children.</p><a href="#sec-letters">Read the letters</a></div>
         <div class="dlh-box"><h3>Participate</h3><p>Answer a question or try a small activity.</p><a href="kids.html">Go to For Kids</a></div>
         <div class="dlh-box"><h3>Attend a workshop</h3><p>A live online hour for schools and groups (ages 7 to 11).</p><a href="book.html">Book a session</a></div>
@@ -51,35 +51,11 @@
       </div>
     </section>
 
-    <section class="dlh" id="method">
-      <h2>The Dear Little Human Method</h2>
-      <p>Five small steps that turn a story into a way to talk about feelings.</p>
-      <ol class="dlh-grid">
-        <li class="dlh-box"><h3>1. Meet</h3><p>Meet a character.</p></li>
-        <li class="dlh-box"><h3>2. Read</h3><p>Read its letter.</p></li>
-        <li class="dlh-box"><h3>3. Recognize</h3><p>Recognize a feeling.</p></li>
-        <li class="dlh-box"><h3>4. Say</h3><p>Put that feeling into words.</p></li>
-        <li class="dlh-box"><h3>5. Reflect</h3><p>Think about it through a small activity.</p></li>
-      </ol>
-      <div class="dlh-box" style="margin-top:8px">
-        <h3>Try it: Nerves</h3>
-        <p><b>Meet:</b> These are your Nerves. Super fast and a bit jumpy.</p>
-        <p><b>Read:</b> &ldquo;So the next time you feel butterflies before a test, that is me.&rdquo;</p>
-        <p><b>Recognize:</b> Have you felt butterflies? That might be nervousness.</p>
-        <p><b>Say:</b> &ldquo;I feel nervous.&rdquo;</p>
-        <p><b>Reflect:</b> Draw where you feel the butterflies.</p>
-        <p><a href="kids.html#c-Nerves">Read the full letter from Nerves</a></p>
-      </div>
-    </section>
+    
 
-    <section class="eh" id="emotional-health">
-      <h2>Emotional health is not the same as mental health</h2>
-      <p>People often confuse the two. They are connected, but they are different.</p>
-      <p><strong>Mental health</strong> is the whole picture: how you think, feel, cope with stress and get along with other people.</p>
-      <p><strong>Emotional health</strong> is one part of that picture, the part about your feelings. It is noticing what you feel, giving it a name, and finding a kind way to express it.</p>
-      <p>You do not have to be unwell to take care of your feelings. That is what these letters are for.</p>
-      <p class="eh-help">These letters do not replace a doctor or a therapist. If you are struggling, please talk to someone you trust. In the US, you can call or text 988 at any time.</p>
-    </section>
+    
+
+    <p style="text-align:center;margin:20px 0 0"><a href="method.html">The Dear Little Human Method</a> &middot; <a href="why.html#emotional-health">What is emotional health?</a></p>
 
     <section class="genre-section" id="sec-letters">
       <div class="section-head">
@@ -230,7 +206,7 @@
     <p style="text-align:center;margin-top:28px"><button type="button" class="dlh-btn" id="see-all" hidden>See all letters</button></p>
     <script>
     (function () {
-      var rest = Array.prototype.slice.call(document.querySelectorAll('#letter-list .card'), 6), b = document.getElementById('see-all');
+      var rest = Array.prototype.slice.call(document.querySelectorAll('#letter-list .card'), 3), b = document.getElementById('see-all');
       if (!rest.length) return;
       rest.forEach(function (c) { c.hidden = true; });
       b.hidden = false;
@@ -249,6 +225,7 @@
         <p role="status" aria-live="polite"></p>
       </form>
     </section>
+    <div class="eh"><p class="eh-help">These letters do not replace a doctor or a therapist. If you are struggling, please talk to someone you trust. In the US, you can call or text 988 at any time.</p></div>
   </main>
 
   <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a><br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
