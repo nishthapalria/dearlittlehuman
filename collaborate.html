@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Collaborate, Dear Little Human</title>
+<meta name="description" content="Work with Nishtha Palria and Dear Little Human: schools, publishers, festivals and cultural organizations.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky">
+
+  <header class="site-head">
+    <span class="mark">est. 2026</span>
+    <h1>Dear Little Human</h1>
+    <nav class="site-nav">
+      <a href="index.html">Letters</a>
+      <a href="kids.html">For Kids</a>
+      <a href="book.html">Book a Session</a>
+      <a href="why.html">Why</a>
+      <a href="about.html">About</a>
+      <a href="collaborate.html" class="current">Collaborate</a>
+      <a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="dlh dlh-intro" style="margin-top:0">
+      <h2>Let's work together</h2>
+      <img src="nishtha.jpg?v=2" alt="Nishtha Palria smiling" style="width:220px;max-width:70%;aspect-ratio:1/1;object-fit:cover;border-radius:18px;border:3px solid var(--ink)">
+      <p>I am Nishtha Palria, the writer behind Dear Little Human. I would love to hear from schools, educators, publishers, festivals and cultural organizations.</p>
+      <p>Email me at <a href="mailto:nishpalria@gmail.com">nishpalria@gmail.com</a></p>
+    </section>
+    <section class="dlh">
+      <form class="dlh-form">
+        <label>Your name<input name="Name" required autocomplete="name"></label>
+        <label>Organization<input name="Organization" autocomplete="organization"></label>
+        <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+        <label>What would you like to do together?<textarea name="Message" rows="5" required></textarea></label>
+        <input type="hidden" name="_subject" value="Collaboration enquiry">
+        <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+        <button class="dlh-btn" type="submit">Send</button>
+        <p role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring.<br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
+</div>
+<script src="forms.js"></script>
+</body>
+</html>

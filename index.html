@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dear Little Human</title>
+<title>Dear Little Human: storytelling for emotional health</title>
+<meta name="description" content="Dear Little Human is a storytelling platform by Nishtha Palria that gives ordinary feelings extraordinary voices, for children and grown-ups.">
 <link rel="stylesheet" href="style.css">
 <style>
 .eh { max-width: 720px; margin: 64px auto 0; }
@@ -25,6 +26,7 @@
       <a href="book.html">Book a Session</a>
       <a href="why.html">Why</a>
       <a href="about.html">About</a>
+      <a href="collaborate.html">Collaborate</a>
       <a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a>
     </nav>
   </header>
@@ -32,7 +34,43 @@
 
   <main class="page mag" id="top">
 
+    <section class="dlh dlh-intro">
+      <h2>Dear Little Human gives ordinary feelings extraordinary voices.</h2>
+      <p>A storytelling platform for emotional health, created by <a href="about.html">Nishtha Palria</a>. Letters from your brain, your heart, your tummy and more, for children and grown-ups.</p>
+    </section>
+
     <a href="kids.html" style="display:block; background:#FFD23F; color:#17150F; border:3px solid #17150F; border-radius:18px; padding:18px 24px; text-align:center; font-size:1.35rem; line-height:1.3;">New! For Kids [Age 7 to 11]: letters from your tummy, your brain and 31 more →</a>
+
+    <section class="dlh" id="experiences">
+      <h2>What you can do here</h2>
+      <div class="dlh-grid">
+        <div class="dlh-box"><h3>Read</h3><p>Letters for grown-ups and for children.</p><a href="#sec-letters">Read the letters</a></div>
+        <div class="dlh-box"><h3>Participate</h3><p>Answer a question or try a small activity.</p><a href="kids.html">Go to For Kids</a></div>
+        <div class="dlh-box"><h3>Attend a workshop</h3><p>A live online hour for schools and groups (ages 7 to 11).</p><a href="book.html">Book a session</a></div>
+        <div class="dlh-box"><h3>Collaborate</h3><p>Schools, publishers, festivals and cultural groups.</p><a href="collaborate.html">Work with me</a></div>
+      </div>
+    </section>
+
+    <section class="dlh" id="method">
+      <h2>The Dear Little Human Method</h2>
+      <p>Five small steps that turn a story into a way to talk about feelings.</p>
+      <ol class="dlh-grid">
+        <li class="dlh-box"><h3>1. Meet</h3><p>Meet a character.</p></li>
+        <li class="dlh-box"><h3>2. Read</h3><p>Read its letter.</p></li>
+        <li class="dlh-box"><h3>3. Recognize</h3><p>Recognize a feeling.</p></li>
+        <li class="dlh-box"><h3>4. Say</h3><p>Put that feeling into words.</p></li>
+        <li class="dlh-box"><h3>5. Reflect</h3><p>Think about it through a small activity.</p></li>
+      </ol>
+      <div class="dlh-box" style="margin-top:8px">
+        <h3>Try it: Nerves</h3>
+        <p><b>Meet:</b> These are your Nerves. Super fast and a bit jumpy.</p>
+        <p><b>Read:</b> &ldquo;So the next time you feel butterflies before a test, that is me.&rdquo;</p>
+        <p><b>Recognize:</b> Have you felt butterflies? That might be nervousness.</p>
+        <p><b>Say:</b> &ldquo;I feel nervous.&rdquo;</p>
+        <p><b>Reflect:</b> Draw where you feel the butterflies.</p>
+        <p><a href="kids.html#c-Nerves">Read the full letter from Nerves</a></p>
+      </div>
+    </section>
 
     <section class="eh" id="emotional-health">
       <h2>Emotional health is not the same as mental health</h2>
@@ -47,7 +85,7 @@
       <div class="section-head">
         <h2>Letters</h2>
       </div>
-      <div class="card-grid">
+      <div class="card-grid" id="letter-list">
       <article class="card">
         <span class="card-genre">Letters</span>
         <h3><a href="post-49.html" style="color:inherit;">A Letter From New Year: Stop Taking Resolutions</a></h3>
@@ -189,11 +227,34 @@
       </div>
     </section>
 
+    <p style="text-align:center;margin-top:28px"><button type="button" class="dlh-btn" id="see-all" hidden>See all letters</button></p>
+    <script>
+    (function () {
+      var rest = Array.prototype.slice.call(document.querySelectorAll('#letter-list .card'), 6), b = document.getElementById('see-all');
+      if (!rest.length) return;
+      rest.forEach(function (c) { c.hidden = true; });
+      b.hidden = false;
+      b.addEventListener('click', function () { rest.forEach(function (c) { c.hidden = false; }); b.hidden = true; });
+    })();
+    </script>
+
+    <section class="dlh" id="newsletter">
+      <h2>Get letters by email</h2>
+      <p>For grown-ups (18+). Leave your email to hear about new letters and sessions.</p>
+      <form class="dlh-form">
+        <label>Your email<input type="email" name="email" required autocomplete="email"></label>
+        <input type="hidden" name="_subject" value="Newsletter signup">
+        <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+        <button class="dlh-btn" type="submit">Sign me up</button>
+        <p role="status" aria-live="polite"></p>
+      </form>
+    </section>
   </main>
 
-  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a></footer>
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a><br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
 </div>
 
 <script src="art.js"></script>
+<script src="forms.js"></script>
 </body>
 </html>

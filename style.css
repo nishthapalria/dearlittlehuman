@@ -466,3 +466,22 @@ body:has(h1.post-title) .entry blockquote.kill-shot { font-size: 1.6rem; }
 .site-head .mark, .stamp-inner, .entry-meta, .exchange .who, .back-link, .entry-row .date, .entry-row .genre-tag, .site-foot, .trending-card .tag, .trending-card .card-date, .card .card-genre, .card .card-date { font-size: 0.95rem !important; letter-spacing: 0.06em !important; }
 .stamp-inner b { font-size: 1.2rem; }
 .site-nav, .genre-pill, .engagement #like-btn, .share-btn { font-size: 1.05rem !important; }
+
+/* ---- Platform sections ---- */
+.dlh { max-width: 860px; margin: 56px auto 0; }
+.dlh h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.1; color: var(--ink); margin: 0 0 16px; }
+.dlh p, .dlh li { font-size: 1.15rem; line-height: 1.55; }
+.dlh-intro { text-align: center; margin: 0 auto 40px; }
+.dlh-intro p { font-size: 1.3rem; }
+.dlh-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.dlh-box { border: 3px solid var(--ink); border-radius: 18px; padding: 18px 20px; background: #FFFDF6; }
+.dlh-box h3 { font-family: var(--display); font-weight: 500; font-size: 1.3rem; margin: 0 0 6px; color: var(--ink); }
+.dlh-box p { font-size: 1.05rem; margin: 0 0 8px; }
+.dlh-btn { display: inline-block; background: #FFD23F; color: var(--ink); border: 3px solid var(--ink); border-radius: 100px; padding: 8px 22px; font: inherit; font-size: 1.1rem; cursor: pointer; }
+.dlh-form { display: grid; gap: 14px; }
+.dlh-form label { display: block; font-size: 1.05rem; }
+.dlh-form input, .dlh-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 6px; padding: 10px 14px; font: inherit; border: 2px solid var(--ink); border-radius: 12px; background: #fff; }
+.dlh-form .trap { position: absolute; left: -9999px; }
+.dlh-form .dlh-btn { justify-self: start; }
+.site-nav { row-gap: 6px; }
+.card[hidden] { display: none; }

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Book a session, Dear Little Human</title>
-<meta name="description" content="Book a live online session about feelings for children aged 7 to 11, with Nishtha Palria. For parents and schools, twice a month.">
+<meta name="description" content="Book a live online session about feelings for children aged 7 to 11, with Nishtha Palria. For schools and groups, twice a month.">
 <link rel="stylesheet" href="style.css">
 <style>
 .sch .sky { max-width: 980px; }
@@ -71,6 +71,7 @@ main.page { animation: none; }
       <a href="book.html" class="current">Book a Session</a>
       <a href="why.html">Why</a>
       <a href="about.html">About</a>
+      <a href="collaborate.html">Collaborate</a>
       <a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a>
     </nav>
   </header>
@@ -96,6 +97,7 @@ main.page { animation: none; }
       <h1>Come and spend an hour with us.</h1>
       <p>Dear Little Human is now a live online session. For one hour, children aged 7 to 11 talk, play and write about what they feel, together with Nishtha.</p>
       <a class="s-btn" href="#book">Book a session</a>
+      <p style="margin-top:16px"><a class="s-mail" href="workshop-guide.pdf" download>Download the workshop guide (PDF)</a></p>
     </section>
 
     <section class="s-box s-yellow">
@@ -136,46 +138,6 @@ main.page { animation: none; }
 
     <section class="s-book" id="book">
       <h2>Book a session</h2>
-      <div class="s-pick" role="group" aria-label="Who is booking?" hidden>
-        <button type="button" data-for="parent" aria-pressed="true">I am a parent</button>
-        <button type="button" data-for="school" aria-pressed="false">I am from a school</button>
-      </div>
-      <div class="s-pane" id="parent">
-      <div class="s-box s-blue">
-      <h2>The details</h2>
-      <dl class="s-facts">
-        <dt>Where</dt><dd>Online, on a video call</dd>
-        <dt>How often</dt><dd>Twice a month, ongoing</dd>
-        <dt>How long</dt><dd>One hour</dd>
-        <dt>Who can join</dt><dd>Children aged 7 to 11, alone or together</dd>
-      </dl>
-      <p>Reach out at <a class="s-mail" href="mailto:nishpalria@gmail.com">nishpalria@gmail.com</a></p>
-      <p class="s-more">More than 3 children? <button type="button" class="s-link">Click here and write how many</button>.</p>
-      <p>Siblings or friends can join together. One parent books for the group.</p>
-      <p>A parent sits in for the whole session.</p>
-      <p style="margin:0">This is a creative writing and feelings session. It is not therapy, counseling or a diagnosis.</p>
-    </div>
-      <form class="s-form" data-kind="parent" novalidate>
-      <h2>Your details</h2>
-      <p style="margin:0">This form is for parents. Tell us a little about your group, and Nishtha will write back to you.</p>
-      <div class="s-grid">
-        <label>Your name<input name="Parent name" required autocomplete="name"></label>
-        <label>Your email<input name="email" type="email" required autocomplete="email"></label>
-        <label>How many children?<select name="Number of children" required><option value="">Choose one</option><option>1 child</option><option>2 children</option><option>3 children</option><option value="More than 3">More than 3 children</option></select></label>
-        <label class="s-count" hidden>Write the number of children<input name="Exact number of children" type="number" min="4" inputmode="numeric" disabled></label>
-        <label>Their ages<input name="Ages" required placeholder="For example, 8 and 10"></label>
-        <label>Time zone<select name="Time zone" required><option value="">Choose one</option><option>Pacific</option><option>Mountain</option><option>Central</option><option>Eastern</option><option>Another time zone</option></select></label>
-        <label>Days and times that suit you<input name="Days and times" required placeholder="For example, Saturdays"></label>
-        <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
-      </div>
-      <label class="tick"><input type="checkbox" name="Parent will sit in the session" value="Yes" required><span>I am a parent or guardian, and I will sit in for the whole session.</span></label>
-      <input type="hidden" name="_subject" value="Book a session: parent"><input type="hidden" name="_template" value="table">
-      <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
-      <button class="s-btn" type="submit">Send</button>
-      <p class="s-msg" role="status" aria-live="polite"></p>
-      <p class="s-note">Nothing is final until Nishtha writes back and you both agree on a time. Your details are used only to reply to you.</p>
-    </form>
-      </div>
       <div class="s-pane" id="school">
       <div class="s-box s-blue">
       <h2>The details</h2>
@@ -183,31 +145,31 @@ main.page { animation: none; }
         <dt>Where</dt><dd>Online, on a video call</dd>
         <dt>How often</dt><dd>Twice a month, ongoing</dd>
         <dt>How long</dt><dd>One hour</dd>
-        <dt>Group size</dt><dd>Up to 20 students, aged 7 to 11</dd>
+        <dt>Group size</dt><dd>Up to 20 children, aged 7 to 11</dd>
       </dl>
       <p>Reach out at <a class="s-mail" href="mailto:nishpalria@gmail.com">nishpalria@gmail.com</a></p>
-      <p>More than 20 students? We split them into groups of up to 20. Each group has its own session, and one form is enough for all of them.</p>
-      <p>A teacher or another member of the school staff stays with the children for the whole session.</p>
+      <p>More than 20 children? We split them into groups of up to 20. Each group has its own session, and one form is enough for all of them.</p>
+      <p>A teacher or another responsible adult from your school or group stays with the children for the whole session.</p>
       <p style="margin:0">This is a creative writing and feelings session. It is not therapy, counseling or a diagnosis.</p>
     </div>
       <form class="s-form" data-kind="school" novalidate>
       <h2>Your details</h2>
-      <p style="margin:0">This form is for schools. Tell us a little about yours, and Nishtha will write back to you.</p>
+      <p style="margin:0">This form is for schools and groups. Tell us a little about yours, and Nishtha will write back to you.</p>
       <div class="s-grid">
-        <label class="wide">School name<input name="School" required autocomplete="organization"></label>
+        <label class="wide">School or group name<input name="School or group" required autocomplete="organization"></label>
         <label>Your name<input name="Name" required autocomplete="name"></label>
-        <label>Your role at the school<input name="Role" required placeholder="Teacher, counselor, principal"></label>
-        <label>School email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Your role<input name="Role" required placeholder="Teacher, counselor, group leader"></label>
+        <label>Your email<input name="email" type="email" required autocomplete="email"></label>
         <label>Phone <small>(optional)</small><input name="Phone" type="tel" autocomplete="tel"></label>
         <label>City and state<input name="City and state" required></label>
         <label>Time zone<select name="Time zone" required><option value="">Choose one</option><option>Pacific</option><option>Mountain</option><option>Central</option><option>Eastern</option><option>Another time zone</option></select></label>
-        <label>Age or grade of the students<input name="Age or grade" required></label>
-        <label>How many students in total?<input name="Number of students" type="number" min="1" required inputmode="numeric"></label>
+        <label>Ages or grades of the children<input name="Age or grade" required></label>
+        <label>How many children in total?<input name="Number of students" type="number" min="1" required inputmode="numeric"></label>
         <label class="wide">Days and times that suit you<input name="Days and times" required placeholder="For example, Tuesdays after 1 pm"></label>
         <label class="wide">Anything else we should know? <small>(optional, please do not include any child’s name or private details)</small><textarea name="Message"></textarea></label>
       </div>
-      <label class="tick"><input type="checkbox" name="Staff member will be present" value="Yes" required><span>A member of our staff will stay with the children during the session.</span></label>
-      <input type="hidden" name="_subject" value="Book a session: school"><input type="hidden" name="_template" value="table">
+      <label class="tick"><input type="checkbox" name="Responsible adult will be present" value="Yes" required><span>A responsible adult from our school or group will stay with the children during the session.</span></label>
+      <input type="hidden" name="_subject" value="Book a session: school or group"><input type="hidden" name="_template" value="table">
       <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
       <button class="s-btn" type="submit">Send</button>
       <p class="s-msg" role="status" aria-live="polite"></p>
@@ -217,7 +179,7 @@ main.page { animation: none; }
     </section>
   </main>
 
-  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a></footer>
+  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a><br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
 </div>
 <script>
 (function () {
@@ -229,8 +191,8 @@ main.page { animation: none; }
     e.preventDefault();
     var el = f.querySelector(':invalid');
     if (el) {
-      var n = el.type === 'checkbox' ? (f.dataset.kind === 'school' ? 'the box about a staff member' : 'the box about sitting in the session') : '“' + el.closest('label').firstChild.textContent.trim() + '”';
-      say(el.name === 'Exact number of children' && el.value ? 'Please write 4 or more. For 1 to 3 children, choose from the list above.' : el.name === 'Number of students' && el.value ? 'Please write the number of students, for example 20.' : el.name === 'email' && el.value ? 'Please check the email address.' : 'Please fill in ' + n + '.', true);
+      var n = el.type === 'checkbox' ? 'the box about a responsible adult' : '“' + el.closest('label').firstChild.textContent.trim() + '”';
+      say(el.name === 'Number of students' && el.value ? 'Please write the number of children, for example 20.' : el.name === 'email' && el.value ? 'Please check the email address.' : 'Please fill in ' + n + '.', true);
       el.focus(); return;
     }
     if (!SEND_TO) { say('This is a preview, so nothing was sent. The form is filled in correctly.'); return; }
@@ -242,22 +204,6 @@ main.page { animation: none; }
       .then(function () { btn.disabled = false; });
   });
 });
-  var many = document.querySelector('[name="Number of children"]'), more = document.querySelector('.s-more');
-  if (!many) { more.hidden = true; }
-  else {
-    var box = document.querySelector('.s-count'), num = box.querySelector('input');
-    function count() { var on = many.value === 'More than 3'; box.hidden = !on; num.disabled = !on; num.required = on; }
-    many.addEventListener('change', count);
-    many.form.addEventListener('reset', function () { setTimeout(count); });
-    more.querySelector('button').addEventListener('click', function () { many.value = 'More than 3'; count(); num.focus(); });
-  }
-  var pick = document.querySelector('.s-pick'), btns = pick.querySelectorAll('button');
-  function show(id) {
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.for === id); document.getElementById(b.dataset.for).hidden = b.dataset.for !== id; });
-  }
-  btns.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.for); }); });
-  pick.hidden = false;
-  show(location.hash === '#school' ? 'school' : 'parent');
 })();
 </script>
 </body>
