@@ -4,29 +4,37 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>A Letter to the Hopeless Romantic — Dear Little Human</title>
+<meta name="description" content="Keep your soft heart. Just give it a security system.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Dear Little Human">
+<meta property="og:title" content="A Letter to the Hopeless Romantic — Dear Little Human">
+<meta property="og:description" content="Keep your soft heart. Just give it a security system.">
+<meta property="og:url" content="https://nishthapalria.github.io/dearlittlehuman/post-38.html">
+<meta property="og:image" content="https://nishthapalria.github.io/dearlittlehuman/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dear Little Human, with Tummy, Brain, Heart and Nerves">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="sky">
 
   <header class="site-head">
-    <span class="mark">est. 2026</span>
-    <h1>Dear Little Human</h1>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="letters.html">Letters for Adults</a>
-      <a href="book.html">For Schools</a>
-      <a href="why.html">Emotional Health</a>
+    <div class="site-title"><a href="index.html">Dear Little Human</a></div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="kids.html">Kids</a>
+      <a href="letters.html" class="current">Adults</a>
+      <a href="book.html">Schools</a>
       <a href="about.html">About</a>
-      <a href="collaborate.html">Why Collaborate</a>
+      <a href="collaborate.html">Collaborate</a>
     </nav>
   </header>
 
 
   <main class="page">
-    <div class="stamp">
-      <div class="stamp-inner"><b>Nov 24</b>2026</div>
-    </div>
     <a class="back-link" href="letters.html">← All letters</a>
     <div class="entry-meta">Letter No. 38</div>
     <div class="entry">
@@ -99,19 +107,20 @@
 })();
 </script>
 
-<div id="disqus_thread"></div>
-<script>
-    var disqus_config = function () {
-        this.page.url = window.location.href;
-        this.page.identifier = "post-38";
-    };
-    (function() {
-        var d = document, s = d.createElement('script');
-        s.src = 'https://hearttalks.disqus.com/embed.js';
-        s.setAttribute('data-timestamp', +new Date());
-        (d.head || d.body).appendChild(s);
-    })();
-</script>
+<section class="write-back" id="write-back">
+  <h2>Write back to this letter</h2>
+  <p>Your note goes straight to Nishtha by email. It is not shown on the site.</p>
+  <form class="dlh-form">
+    <label>Your note<textarea name="Message" rows="5" required></textarea></label>
+    <label>Your email <small>(optional, only if you would like a reply)</small><input type="email" name="email" autocomplete="email"></label>
+    <input type="hidden" name="Letter" value="A Letter to the Hopeless Romantic">
+    <input type="hidden" name="_subject" value="Someone wrote back: A Letter to the Hopeless Romantic">
+    <label class="trap" aria-hidden="true">Leave this empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+    <button class="dlh-btn" type="submit">Send my note</button>
+    <p role="status" aria-live="polite"></p>
+  </form>
+  <p class="help">These letters do not replace a doctor or a therapist. If you are struggling, please talk to someone you trust. In the US, you can call or text 988 at any time.</p>
+</section>
 
 <script type="module">
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
@@ -144,8 +153,13 @@
 </script>
   </main>
 
-  <footer class="site-foot">Written by the girl who refuses to let her days be boring.<br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
+  <footer class="site-foot">
+    <nav class="foot-links" aria-label="More"><a href="why.html">What is emotional health?</a><a href="method.html">The Method</a><a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a></nav>
+    <p>Written by the girl who refuses to let her days be boring.</p>
+    <p>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</p>
+  </footer>
 </div>
 <script src="art.js"></script>
+<script src="forms.js"></script>
 </body>
 </html>

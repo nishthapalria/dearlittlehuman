@@ -5,11 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Schools, Dear Little Human</title>
 <meta name="description" content="Book a live online session about feelings for children aged 7 to 11, with Nishtha Palria. For schools and groups, twice a month.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dear Little Human">
+<meta property="og:title" content="For Schools, Dear Little Human">
+<meta property="og:description" content="Book a live online session about feelings for children aged 7 to 11, with Nishtha Palria. For schools and groups, twice a month.">
+<meta property="og:url" content="https://nishthapalria.github.io/dearlittlehuman/book.html">
+<meta property="og:image" content="https://nishthapalria.github.io/dearlittlehuman/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dear Little Human, with Tummy, Brain, Heart and Nerves">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 <style>
 .sch .sky { max-width: 980px; }
 .sch .site-head { margin-bottom: 24px; }
-.sch .site-nav { flex-wrap: wrap; row-gap: 6px; column-gap: 26px; }
 .sch main p, .sch main li { font-size: 1.22rem; line-height: 1.5; margin: 0 0 14px; }
 .sch h2 { font-weight: 400; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.05; margin: 0 0 18px; color: var(--ink); }
 .sch h3 { font-weight: 400; font-size: 1.8rem; line-height: 1.1; margin: 0 0 8px; color: var(--ink); }
@@ -18,7 +29,7 @@ main.page { animation: none; }
 .s-hero h1 { font-weight: 400; font-size: clamp(2.7rem, 7.6vw, 4.4rem); line-height: 1; margin: 0 0 18px; color: var(--ink); }
 .s-hero .faces { display: flex; justify-content: center; gap: 4px; margin: 0 0 14px; }
 .s-hero .faces svg { width: 24%; max-width: 132px; height: auto; }
-.s-btn { display: inline-block; background: #FFD23F; border: 3px solid var(--ink); border-radius: 100px; padding: 9px 26px; font-family: inherit; font-size: 1.25rem; line-height: 1.4; color: var(--ink); cursor: pointer; }
+.s-btn { display: inline-block; background: #FFD23F; border: 3px solid var(--ink); border-radius: 100px; padding: 9px 26px; font-family: var(--display); font-size: 1.25rem; line-height: 1.4; color: var(--ink); cursor: pointer; }
 .s-btn:hover { background: #F7C21E; color: var(--ink); }
 .s-btn:disabled { opacity: .6; cursor: default; }
 .s-box { border-radius: 26px; padding: 46px 48px; margin: 0 0 30px; }
@@ -46,8 +57,7 @@ main.page { animation: none; }
 .s-form .trap { position: absolute; left: -9999px; }
 .sch main .s-note { font-size: 1.05rem; color: #6A6256; margin: 16px 0 0; }
 .sch main .s-msg { margin: 18px 0 0; } .sch main .s-msg:empty { display: none; } .s-msg.bad { color: #A3200F; }
-@media (max-width: 760px) { .s-box, .s-form { padding: 32px 20px; } .s-learn, .s-grid { grid-template-columns: 1fr; } .s-part { grid-template-columns: 1fr; gap: 6px; } .s-part svg { width: 130px; } .s-facts { grid-template-columns: 1fr; gap: 0; } .s-facts dd { margin-bottom: 12px; } .sch .site-nav { column-gap: 20px; } }
-.s-price { display: flex; flex-wrap: wrap; gap: 12px clamp(18px, 5vw, 44px); margin: 6px 0 16px; } .sch main .s-price p { margin: 0; } .s-price b { display: block; font-weight: 400; font-size: clamp(2.1rem, 6vw, 2.7rem); line-height: 1.1; color: var(--ink); }
+@media (max-width: 760px) { .s-box, .s-form { padding: 32px 20px; } .s-learn, .s-grid { grid-template-columns: 1fr; } .s-part { grid-template-columns: 1fr; gap: 6px; } .s-part svg { width: 130px; } .s-facts { grid-template-columns: 1fr; gap: 0; } .s-facts dd { margin-bottom: 12px; } }
 .s-form label[hidden], .s-more[hidden] { display: none; }
 .s-mail { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .s-link { background: none; border: 0; padding: 4px 0; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; } .s-link:focus-visible { outline: 4px solid #5FB4D6; outline-offset: 2px; }
@@ -57,23 +67,26 @@ main.page { animation: none; }
 .s-pick button[aria-pressed=true] { background: #FFD23F; }
 .s-pick button:focus-visible { outline: 4px solid #5FB4D6; outline-offset: 2px; }
 .s-pane { margin-bottom: 40px; } .s-pane[hidden] { display: none; }
+.s-who { display: grid; grid-template-columns: 170px 1fr; gap: 34px; align-items: center; margin: 0 0 46px; }
+.s-who img { display: block; width: 100%; aspect-ratio: 1/1; object-fit: cover; border: 3px solid var(--ink); border-radius: 14px 24px 16px 22px; }
+.s-kit { background: #FFFDF6; border: 3px solid var(--ink); border-radius: 26px; padding: 30px 34px; max-width: 620px; margin: 0 auto 14px; }
+.s-kit .top { display: flex; align-items: center; gap: 16px; margin: 0 0 10px; } .s-kit .top svg { width: 84px; flex: none; } .s-kit h3 { margin: 0; }
+.s-kit dl { margin: 0; } .s-kit dt { font-size: 1.1rem; font-weight: 700; margin-top: 18px; } .s-kit dd { margin: 0; height: 34px; border-bottom: 2px dashed #9A917F; }
+.s-kitwrap { margin: 0 0 46px; } .s-kitwrap > h2, .s-kitwrap > p { text-align: center; }
+@media (max-width: 760px) { .s-who { grid-template-columns: 1fr; gap: 16px; } .s-who img { width: 150px; } .s-kit { padding: 22px 20px; } }
 </style>
 </head>
 <body class="sch">
 <div class="sky">
 
   <header class="site-head">
-    <span class="mark">est. 2026</span>
-    <h1>Dear Little Human</h1>
-    <nav class="site-nav">
-      <a href="index.html">Home</a>
-      <a href="letters.html">Letters for Adults</a>
-      <a href="kids.html">For Kids</a>
-      <a href="book.html" class="current">For Schools</a>
-      <a href="why.html">Emotional Health</a>
+    <div class="site-title"><a href="index.html">Dear Little Human</a></div>
+    <nav class="site-nav" aria-label="Main">
+      <a href="kids.html">Kids</a>
+      <a href="letters.html">Adults</a>
+      <a href="book.html" class="current">Schools</a>
       <a href="about.html">About</a>
-      <a href="collaborate.html">Why Collaborate</a>
-      <a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a>
+      <a href="collaborate.html">Collaborate</a>
     </nav>
   </header>
 
@@ -101,9 +114,16 @@ main.page { animation: none; }
       <p style="margin-top:16px"><a class="s-mail" href="workshop-guide.pdf" download>Download the workshop guide (PDF)</a></p>
     </section>
 
+    <section class="s-who">
+      <img src="nishtha.jpg?v=2" alt="Nishtha Palria smiling">
+      <div><h2>Meet Nishtha</h2>
+      <p>Nishtha Palria writes the Dear Little Human letters and leads every session. She is a writer, and a radio and on-camera host, based in San Jose, California, with a Master&rsquo;s degree in English Literature.</p>
+      <p style="margin:0"><a class="s-mail" href="about.html">More about Nishtha</a></p></div>
+    </section>
+
     <section class="s-hour">
       <h2>What happens when you book</h2>
-      <ul>
+      <ul class="s-steps">
         <li><b>1. Send the form</b> at least 2 weeks before the date you want.</li>
         <li><b>2. Nishtha writes back</b> and you agree on the date, time and other details by email.</li>
         <li><b>3. Your class is confirmed.</b></li>
@@ -145,6 +165,16 @@ main.page { animation: none; }
         <div><h3>My Little Emotional Toolkit</h3>
         <p>Every child makes a card of their own to take home.</p>
         <p class="say">When I feel overwhelmed, I can... When I feel angry, I can... When I need help, I can talk to... One thing I want to remind myself is...</p></div></div>
+    </section>
+
+    <section class="s-kitwrap">
+      <h2>A look at the take-home card</h2>
+      <p>Children fill in their own words. There are no wrong answers.</p>
+      <div class="s-kit"><div class="top"><svg viewBox="0 0 200 168" aria-hidden="true"><ellipse cx="100" cy="160" rx="56" ry="5" fill="#E3E1D8" opacity="0.8"/><polygon points="100.0,16.0 118.8,62.1 168.5,65.8 130.4,97.9 142.3,146.2 100.0,120.0 57.7,146.2 69.6,97.9 31.5,65.8 81.2,62.1" fill="#FF9F1C" stroke="#1A1A1A" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="88" cy="84" r="5" fill="#1A1A1A"/><circle cx="112" cy="84" r="5" fill="#1A1A1A"/><circle cx="89.5" cy="82.5" r="1.6" fill="#fff"/><circle cx="113.5" cy="82.5" r="1.6" fill="#fff"/>
+<path d="M86 98h28c0 12-7 18-14 18s-14-6-14-18z" fill="#E23D22" stroke="#1A1A1A" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M30 28l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FFFCF3" stroke="#1A1A1A" stroke-width="2.5" stroke-linejoin="round"/></svg><h3>My Little Emotional Toolkit</h3></div>
+      <dl><dt>When I feel overwhelmed, I can...</dt><dd></dd><dt>When I feel angry, I can...</dt><dd></dd><dt>When I need help, I can talk to...</dt><dd></dd><dt>One thing I want to remind myself is...</dt><dd></dd></dl></div>
     </section>
 
     <section class="s-hour">
@@ -202,7 +232,11 @@ main.page { animation: none; }
     </section>
   </main>
 
-  <footer class="site-foot">Written by the girl who refuses to let her days be boring. &middot; Also on <a href="https://nishthapalria.github.io/chaatandchatter/" style="color: var(--accent);">Chaat and Chatter</a><br>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</footer>
+  <footer class="site-foot">
+    <nav class="foot-links" aria-label="More"><a href="why.html">What is emotional health?</a><a href="method.html">The Method</a><a href="https://nishthapalria.github.io/chaatandchatter/">Chaat and Chatter</a></nav>
+    <p>Written by the girl who refuses to let her days be boring.</p>
+    <p>&copy; 2026 Nishtha Palria. All letters, characters and stories of Dear Little Human are her original work. All rights reserved.</p>
+  </footer>
 </div>
 <script>
 (function () {

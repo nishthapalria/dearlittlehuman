@@ -1,13 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap');
+@import url('font-hand.css');
+@import url('font-body.css');
 
 :root {
   --paper: #FBF8F3;
   --paper-alt: #F3EEE3;
   --ink: #17150F;
   --text: #221F18;
-  --text-soft: #7A7264;
+  --text-soft: #665F52;
   --accent: #9C4630;
   --accent-soft: #C98066;
   --line: #E4DDCC;
@@ -270,7 +269,6 @@ hr.rule { border: none; border-top: 1px solid var(--line); margin: 56px 0; }
   transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 .engagement #like-btn:hover { background: var(--ink); border-color: var(--ink); color: var(--paper); }
-#disqus_thread { margin-top: 34px; }
 
 .share-row {
   display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
@@ -447,14 +445,14 @@ body:has(h1.post-title) .entry h1.post-title { font-family: 'Gochi Hand', 'Comic
 body:has(h1.post-title) .entry .dek { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.3rem; line-height: 1.4; }
 body:has(h1.post-title) .entry p,
 body:has(h1.post-title) .entry ul.tactics li,
-body:has(h1.post-title) .entry ol.tactics li { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-size: 1.28rem; line-height: 1.55; letter-spacing: 0.005em; }
+body:has(h1.post-title) .entry ol.tactics li { font-family: var(--body); font-size: 1.28rem; line-height: 1.55; letter-spacing: 0.005em; }
 body:has(h1.post-title) .entry blockquote.kill-shot { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.9rem; line-height: 1.25; letter-spacing: 0; }
 body:has(h1.post-title) .entry h3.sub { font-family: 'Gochi Hand', 'Comic Sans MS', cursive; font-style: normal; font-size: 1.7rem; }
 .letter-art text { font-family: 'Gochi Hand', 'Gaegu', cursive !important; font-weight: 400; }
 
 /* ---- Site-wide hand lettering ---- */
-:root { --display: 'Gochi Hand', 'Comic Sans MS', cursive; --body: 'Gochi Hand', 'Comic Sans MS', cursive; --mono: 'Gochi Hand', 'Comic Sans MS', cursive; }
-html { font-size: 112.5%; }
+:root { --display: 'Gochi Hand', 'Comic Sans MS', cursive; --body: 'Nunito', system-ui, sans-serif; --mono: 'Nunito', system-ui, sans-serif; }
+html { font-size: 100%; }
 body { font-size: 1rem; line-height: 1.6; }
 .sky *, .sky { font-style: normal !important; }
 .site-head h1 { font-weight: 400; letter-spacing: 0; }
@@ -487,7 +485,67 @@ body:has(h1.post-title) .entry blockquote.kill-shot { font-size: 1.6rem; }
 .card[hidden] { display: none; }
 .dlh-two { grid-template-columns: 1fr 1fr; gap: 10px; }
 .dlh-two .dlh-box { padding: 12px 14px; }
-.dlh-two .dlh-box p { display: none; }
 .dlh-two .dlh-box h3 { font-size: 1.15rem; }
 body.home .dlh { margin-top: 32px; }
 body.home .site-head { padding: 28px 0 12px; margin-bottom: 20px; }
+
+/* ---- Shared header and footer: same five links on every page ---- */
+.site-head, body.home .site-head { padding: 34px 0 10px; margin-bottom: 34px; }
+.site-title, .site-head h1.site-title { font-family: var(--display); font-weight: 400; font-size: clamp(2.6rem, 8vw, 4.4rem); line-height: 1; letter-spacing: 0; margin: 0 0 16px; color: var(--ink); }
+.site-title a, .site-title a:hover { color: inherit; background-image: none; }
+.site-nav { gap: 4px 28px; letter-spacing: 0; text-transform: none; font-weight: 700; }
+.site-nav a { padding: 6px 2px; border-bottom: 3px solid transparent; }
+.site-nav a.current { border-bottom-color: #FFD23F; }
+.site-foot { text-transform: none; letter-spacing: 0 !important; font-size: .9rem !important; line-height: 1.5; }
+.site-foot p { margin: 0 auto 6px; max-width: 44em; }
+.foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 24px; margin: 0 0 16px; font-weight: 700; }
+.foot-links a { color: var(--accent); padding: 4px 0; }
+
+/* ---- Homepage opening ---- */
+.hero { display: grid; grid-template-columns: 1fr 1.1fr; gap: 48px; align-items: center; margin: 10px 0 56px; }
+.hero h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 18px; color: var(--ink); text-wrap: balance; }
+.hero p { font-size: 1.2rem; line-height: 1.55; margin: 0 0 24px; }
+.hero .link { background-size: 100% 1px; }
+.hero-go { display: flex; flex-wrap: wrap; gap: 12px; }
+.dlh-btn { font-family: var(--display); font-size: 1.3rem; line-height: 1.4; background-image: none; }
+.dlh-btn:hover, .dlh-btn:focus-visible { background-color: #F7C21E; color: var(--ink); }
+.dlh-btn.plain { background-color: #FFFDF6; } .dlh-btn.plain:hover { background-color: #FFE48F; }
+.hero-line { position: relative; margin: 0 0 22px; background: #FFFDF6; border: 3px solid var(--ink); border-radius: 22px 22px 22px 6px; padding: 16px 22px; }
+.hero-line blockquote { font-family: var(--display); font-size: 1.6rem; line-height: 1.25; margin: 0; color: var(--ink); }
+.hero-line figcaption { font-weight: 700; font-size: .95rem; margin-top: 6px; color: var(--accent); }
+.hero-cast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.hero-cast a { display: flex; flex-direction: column; align-items: center; border: 3px solid var(--ink); border-radius: 14px; padding: 8px 6px 6px; color: var(--ink); background-image: none; transition: transform .2s ease; }
+.hero-cast a:hover, .hero-cast a:focus-visible { transform: translateY(-4px) rotate(-1.5deg); color: var(--ink); }
+.hero-cast svg { display: block; width: 100%; height: auto; }
+.hero-cast span { font-family: var(--display); font-size: 1.15rem; line-height: 1.2; background: #FFFDF6; border-radius: 8px; padding: 0 8px; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; gap: 30px; margin-bottom: 40px; } }
+.dlh-two .dlh-box { padding: 18px 20px; } .dlh-two { gap: 16px; }
+.dlh-two .dlh-box h3 { font-size: 1.5rem; }
+.dlh-box > a { font-weight: 700; color: var(--accent); }
+@media (max-width: 600px) { .dlh-two { grid-template-columns: 1fr; } }
+
+/* ---- Write back to a letter ---- */
+.write-back { margin: 48px 0 0; background: #CDEBF7; border: 3px solid var(--ink); border-radius: 22px; padding: 28px 30px; }
+.write-back h2 { font-family: var(--display); font-weight: 400; font-size: 2.1rem; line-height: 1.1; margin: 0 0 8px; color: var(--ink); }
+.write-back p { margin: 0 0 16px; } .write-back p[role=status] { margin: 0; } .write-back p[role=status]:empty { display: none; }
+.write-back .help { font-size: .92rem; margin: 20px 0 0; }
+@media (max-width: 600px) { .write-back { padding: 22px 18px; } }
+
+/* Handwriting for the greeting and sign-offs, plain type for reading */
+body:has(h1.post-title) .entry p.salute { font-family: var(--display); font-size: 1.4rem; }
+.about main p.sign { font-family: var(--display); font-size: 1.5rem; }
+.entry-meta { padding-right: 0; }
+
+/* Handwriting on every page heading and button */
+.sch h2, .sch h3, .s-hero h1, .ab-hero h1, .ab-sun h2, .ab-reply h2, .s-btn, .ab-go a { font-family: var(--display); }
+.card-art text { font-family: 'Gochi Hand', cursive !important; font-weight: 400; }
+body:has(h1.post-title) .entry .dek { font-size: 1.45rem; }
+.entry blockquote.kill-shot { margin-left: 0; margin-right: 0; }
+.dlh p > a:not(.dlh-btn), .eh p > a, main > p > a { color: var(--accent); background-size: 100% 1px; }
+.dlh-grid + p { margin-top: 24px; }
+.hero > * { min-width: 0; }
+.s-steps { list-style: none; padding: 0; }
+@media (max-width: 600px) {
+  .site-nav { gap: 2px 13px; font-size: .95rem !important; }
+  .hero-cast { gap: 8px; } .hero-cast a { padding: 6px 3px 5px; border-width: 2.5px; } .hero-cast span { font-size: 1rem; padding: 0 5px; }
+}
